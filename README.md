@@ -28,7 +28,7 @@ La ruta de detalle se escribía por separado en el enlace de cada tarjeta y en l
 
 `vercel.json` configura Vite, el comando `pnpm run build`, la carpeta de salida `dist` y la reescritura a `index.html` para abrir o recargar rutas de detalle con React Router.
 
-URL pública de Vercel pendiente de publicación.
+[Abrir Pulso Abierto en Vercel](https://pulso-abierto-alpha-five.vercel.app/).
 
 ## Verificación final
 
@@ -36,4 +36,4 @@ URL pública de Vercel pendiente de publicación.
 - Pruebas: 12 aprobadas en 3 archivos.
 - Build: TypeScript y Vite completaron la compilación y generaron `dist`.
 - Preview: Chrome a 1366 y 390 px. CoinGecko devolvió HTTP 200 y se mostraron las tres cotizaciones. Se comprobó la validación del formulario, el filtro de favoritos, la navegación, la recarga del detalle y la persistencia. No hubo errores bloqueantes en la consola.
-- GitHub y despliegue en Vercel: pendientes.
+- Producción: Vercel desplegó el commit `20d4d6c` desde la rama `main` de GitHub. El 6 de diciembre de 2026 se verificaron la consulta real a CoinGecko, el formulario, la navegación, la apertura directa y recarga del detalle y los favoritos en Chrome a 1366 y 390 px. La consola no registró errores durante estos recorridos.
